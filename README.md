@@ -90,7 +90,7 @@ python -B -m unittest discover -s mouse_embryo_run -p "test_*.py" -v
 
 ## Precomputed outputs and Source Data
 
-Complete model outputs across all five datasets—including per-section embeddings, spatial domain assignments, aligned coordinates, evaluation checkpoints, and checksum manifests—will be deposited in Zenodo under the reserved DOI `10.5281/zenodo.23565796` upon publication.
+Complete model outputs across all five datasets—including per-section embeddings, spatial domain assignments, aligned coordinates, evaluation checkpoints, and checksum manifests—will be deposited in Zenodo under the reserved DOI `10.5281/zenodo.24913346` upon publication.
 
 ## Citation
 
